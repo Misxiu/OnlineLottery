@@ -1,0 +1,7 @@
+@startuml
+'https://plantuml.com/sequence-diagram
+
+autonumber
+
+门卫->学生:核查假条时间，放行
+@enduml

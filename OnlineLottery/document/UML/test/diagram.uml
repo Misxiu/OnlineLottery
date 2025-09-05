@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement />
+  <nodes>
+    <node x="-33.0" y="-14.0">aa</node>
+  </nodes>
+  <notes />
+  <edges />
+  <settings layout="分层" zoom="1.0" showDependencies="false" x="362.5" y="99.5" />
+  <SelectedNodes>
+    <node>aa</node>
+  </SelectedNodes>
+  <Categories />
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>
+

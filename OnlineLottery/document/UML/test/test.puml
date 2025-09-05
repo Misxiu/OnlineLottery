@@ -1,0 +1,31 @@
+@startuml
+'https://plantuml.com/use-case-diagram
+left to right direction
+actor 学生
+actor 系统
+actor 辅导员
+actor 主任
+
+usecase (发起进出校请求) #red
+usecase (使用进出校) #aliceblue
+usecase (审批进出校请求) #aliceblue
+usecase (记录进出校) #aliceblue
+usecase (撤销进出校请求) #aliceblue
+usecase (记录有异常) #aliceblue
+usecase (记录无异常) #aliceblue
+usecase (审批通过) #aliceblue
+usecase (审批不通过) #aliceblue
+
+学生-->发起进出校请求
+学生-->撤销进出校请求
+学生-->使用进出校
+辅导员-->审批进出校请求
+主任-->审批进出校请求
+系统-->记录进出校
+
+记录进出校--|>记录有异常:<<include>>
+记录进出校--|>记录无异常:<<include>>
+
+审批进出校请求--|>审批通过:<<include>>
+审批进出校请求--|>审批不通过:<<include>>
+@enduml
